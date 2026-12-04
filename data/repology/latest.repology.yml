@@ -103,6 +103,17 @@
     - danth@danth.me
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: ascii-image-converter
+  visiblename: ascii-image-converter
+  version: 1.13.1
+  origversion: null
+  status: newest
+  summary: Convert images into ASCII art on the console
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: ascii-image-converter
   visiblename: ascii-image-converter
